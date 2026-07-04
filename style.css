@@ -17,7 +17,6 @@ header {
 
 body {
     background-color: black !important;
-
 }
 
 .logo {
@@ -28,6 +27,10 @@ body {
     margin: 20px 20px;
     font-size: 50px;
     letter-spacing: 10px;
+}
+
+.logo span{
+    color: white !important;
 }
 
 ul {
@@ -67,18 +70,26 @@ ul li a {
     display: flex;
     align-items: center;
     /* justify-content: space-between; */
-    gap: 40px;
-    padding: 23px;
+    gap: 100px;
+    padding: 43px;
 }
 
 .Hero-section img {
+    margin-top: 20px;
     width: 450px;
     max-width: 100%;
     height: auto;
     border-top-left-radius: 50%;
     border-top-right-radius: 50%;
     border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    box-shadow:  10px 10px 90px red, -10px -10px 90px red;
 }
+
+/* .hero-heading{
+    margin-left: 20px;
+} */
+
 .Hero-section h1 {
     margin-top: 100px;
     font-family: "Bla ck Ops One", system-ui;
@@ -113,7 +124,7 @@ ul li a {
 }   
 
 
-.icons i {
+.icons i { 
     margin-top: 20px;
     font-size: 30px;
     /* gap: 300px; */
@@ -138,10 +149,6 @@ button:hover {
     transform: scale(1.1);
     box-shadow: 1px 1px 4px red, -1px -1px 20px red;
 }
-
-/* ===================
-   TABLET
-=================== */
 
 @media (max-width: 1024px) {
 
@@ -174,10 +181,6 @@ button:hover {
         font-size: 18px;
     }
 }
-
-/* ===================
-   MOBILE
-=================== */
 
 @media (max-width: 768px) {
 
@@ -230,10 +233,6 @@ button:hover {
         font-size: 24px;
     }
 }
-
-/* ===================
-   SMALL MOBILE
-=================== */
 
 @media (max-width: 480px) {
 
