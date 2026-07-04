@@ -1,4 +1,6 @@
-var user = alert("Wellcome To My Portfolio")
+if (window.location.pathname.includes("index.html")) {
+    alert("Welcome To My Portfolio");
+}
 
 let texts = ["Software Developer", "Frontend Developer", "Web Developer"];
 let i = 0;
